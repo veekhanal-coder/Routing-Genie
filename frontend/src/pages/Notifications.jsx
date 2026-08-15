@@ -49,7 +49,7 @@ export default function Notifications() {
           {loading && <p className="muted small">Loading…</p>}
           {!loading && items.length === 0 && (
             <p className="muted small" style={{ marginTop: 20 }}>
-              You're all caught up — no notifications right now.
+              You're all caught up - no notifications right now.
             </p>
           )}
           {items.map((n) => {
