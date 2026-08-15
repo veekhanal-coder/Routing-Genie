@@ -1,0 +1,31 @@
+# --- Frontend (Vite/React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env
+frontend/.env.local
+
+# --- Backend (Python) ---
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+backend/*.pyc
+backend/routing_genie.db
+backend/.env
+
+# --- General Python ---
+__pycache__/
+*.pyc
+
+# --- Editor / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
