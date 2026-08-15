@@ -3,7 +3,7 @@
 // Base URL comes from VITE_API_BASE_URL (see .env.example). When not set,
 // it falls back to localhost:8000 for local development.
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://routing-genie.onrender.com';
 const TOKEN_KEY = 'routing-genie:token';
 const USER_KEY = 'routing-genie:user';
 
