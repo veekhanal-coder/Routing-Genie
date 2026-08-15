@@ -8,7 +8,7 @@ export default function PhoneFrame({ children }) {
         </div>
       </div>
       <p className="app-shell__caption">
-        Live Bangkok traffic routing — a working demo of the mockups, running entirely in your browser.
+        Live Bangkok traffic routing - a working demo of the mockups, running entirely in your browser.
       </p>
       <div className="phone">{children}</div>
     </div>
